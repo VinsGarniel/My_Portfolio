@@ -1,0 +1,57 @@
+body{
+  background-image: url("home.jpg");
+  height: 100%;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  background-size: cover;
+  position: relative;
+  font-family: 'Armata';
+}
+
+.container{
+  background-color: rgb(51, 51, 51, 75%);
+  border-style: double;
+  border-color: white;
+  border-radius: 8px;
+  padding: 10px;
+  margin: auto auto 5px auto;
+}
+
+.button {
+      background-color: rgb(51, 51, 51, 75%);
+      border-style: groove;
+      border-color: turquoise;
+      border-radius: 8px;
+      color: white;
+      padding: 2px 32px;
+      text-align: center;
+      text-decoration: none;
+      display: inline-block;
+      font-size: 18px;
+      cursor: pointer;
+}
+
+#navigation{
+  padding: 20px;
+}
+
+#future_plans{
+
+  padding: 50px;
+
+}
+
+
+a:hover{
+  background-color: #a6a6a6;
+  transition-duration: 0.8s;
+}
+
+a{
+  color: turquoise;
+}
+
+.background{
+  padding: 50px;
+}
